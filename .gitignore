@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (download per project README)
+data/
+*.csv
+*.tsv
+*.zip
+*.gz
+*.parquet
+*.xlsx
+*.json.gz
+
+# Saved models
+*.pkl
+*.joblib
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
