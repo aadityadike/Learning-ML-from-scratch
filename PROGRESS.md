@@ -6,8 +6,8 @@
 |---|---|
 | **Phase** | Phase 0: Setup and Python refresh |
 | **Project** | `00-setup` |
-| **Next task** | Create the venv, install requirements, and launch Jupyter |
-| **Last session** | none yet (repo created 2026-12-03) |
+| **Next task** | Launch Jupyter, then start `python_refresh.ipynb` (slicing, comprehensions) |
+| **Last session** | 2026-12-03 |
 
 ---
 
@@ -17,7 +17,7 @@ A project is **done** only when both the from-scratch and library parts are fini
 
 ### Phase 0: Setup and Python refresh (week 1, first few days), [`00-setup`](00-setup/README.md)
 
-- [ ] Create venv in `.venv/`, install `requirements.txt`
+- [x] Create venv in `.venv/`, install `requirements.txt`
 - [ ] Launch Jupyter and run a first cell
 - [ ] Python refresh: dynamic typing and duck typing (vs Go/Java static types)
 - [ ] Python refresh: lists, dicts, tuples, sets
