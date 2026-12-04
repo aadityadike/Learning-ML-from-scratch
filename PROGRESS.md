@@ -6,8 +6,8 @@
 |---|---|
 | **Phase** | Phase 0: Setup and Python refresh |
 | **Project** | `00-setup` |
-| **Next task** | Launch Jupyter, then start `python_refresh.ipynb` (slicing, comprehensions) |
-| **Last session** | 2026-12-03 |
+| **Next task** | Write the 2 comprehension exercises yourself (list of word lengths; filtered dict), then slicing predictions |
+| **Last session** | 2026-12-04 |
 
 ---
 
@@ -18,8 +18,8 @@ A project is **done** only when both the from-scratch and library parts are fini
 ### Phase 0: Setup and Python refresh (week 1, first few days), [`00-setup`](00-setup/README.md)
 
 - [x] Create venv in `.venv/`, install `requirements.txt`
-- [ ] Launch Jupyter and run a first cell
-- [ ] Python refresh: dynamic typing and duck typing (vs Go/Java static types)
+- [x] Launch Jupyter and run a first cell
+- [x] Python refresh: dynamic typing and duck typing (vs Go/Java static types)
 - [ ] Python refresh: lists, dicts, tuples, sets
 - [ ] Python refresh: list/dict comprehensions
 - [ ] Python refresh: slicing (including negative indices and steps)
