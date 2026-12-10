@@ -6,8 +6,8 @@
 |---|---|
 | **Phase** | Phase 0: Setup and Python refresh |
 | **Project** | `00-setup` |
-| **Next task** | Write the 2 comprehension exercises yourself (list of word lengths; filtered dict), then slicing predictions |
-| **Last session** | 2026-12-04 |
+| **Next task** | Slicing predictions on `xs = list(range(10))` in a new notebook cell, then tuples and sets |
+| **Last session** | 2026-12-10 |
 
 ---
 
@@ -21,7 +21,7 @@ A project is **done** only when both the from-scratch and library parts are fini
 - [x] Launch Jupyter and run a first cell
 - [x] Python refresh: dynamic typing and duck typing (vs Go/Java static types)
 - [ ] Python refresh: lists, dicts, tuples, sets
-- [ ] Python refresh: list/dict comprehensions
+- [x] Python refresh: list/dict comprehensions
 - [ ] Python refresh: slicing (including negative indices and steps)
 - [ ] Python refresh: functions as objects, lambdas, `*args` / `**kwargs`
 - [ ] Python refresh: classes, `__init__`, `self`, dunder methods
